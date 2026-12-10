@@ -12,6 +12,12 @@ public class Main {
 			order.getOrderById("1");
 			order.getOrderById("1");
 			order.getOrderById("1");
+			try {
+				order.testThrows();
+			} catch (Exception e) {
+				System.out.println("test");
+			}
+
 
 		}
 	}
